@@ -252,6 +252,11 @@
       "type": "scene",
       "name": "565",
       "number": 565
+    },
+    {
+      "id": "characters-Mirage-1797884583404",
+      "type": "character",
+      "name": "Mirage"
     }
   ]
 }
