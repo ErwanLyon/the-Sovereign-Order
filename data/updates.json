@@ -263,6 +263,11 @@
       "type": "image",
       "name": "Donna",
       "src": "images/encyclopedie/Donna-4-1797884678363-e4h7jd.jpg"
+    },
+    {
+      "id": "characters-Drexia-1797885073461",
+      "type": "character",
+      "name": "Drexia"
     }
   ]
 }
