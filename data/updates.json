@@ -268,6 +268,24 @@
       "id": "characters-Drexia-1797885073461",
       "type": "character",
       "name": "Drexia"
+    },
+    {
+      "id": "image-Cassie-images/encyclopedie/Cassie-7-1797887831585-1slxtc.jpg-1797888093679",
+      "type": "image",
+      "name": "Cassie",
+      "src": "images/encyclopedie/Cassie-7-1797887831585-1slxtc.jpg"
+    },
+    {
+      "id": "image-Ilyra-images/encyclopedie/Ilyra-3-1797888041205-r2k2s1.jpg-1797888093679",
+      "type": "image",
+      "name": "Ilyra",
+      "src": "images/encyclopedie/Ilyra-3-1797888041205-r2k2s1.jpg"
+    },
+    {
+      "id": "image-Myrine-images/encyclopedie/Myrine-4-1797887864740-5g0s7k.jpg-1797888093679",
+      "type": "image",
+      "name": "Myrine",
+      "src": "images/encyclopedie/Myrine-4-1797887864740-5g0s7k.jpg"
     }
   ]
 }
