@@ -336,6 +336,36 @@
       "id": "characters-Marlow-1798229312759",
       "type": "character",
       "name": "Marlow"
+    },
+    {
+      "id": "scene-571-1798575853429",
+      "type": "scene",
+      "name": "571",
+      "number": 571
+    },
+    {
+      "id": "scene-572-1798575853429",
+      "type": "scene",
+      "name": "572",
+      "number": 572
+    },
+    {
+      "id": "scene-573-1798575853429",
+      "type": "scene",
+      "name": "573",
+      "number": 573
+    },
+    {
+      "id": "scene-574-1798575853429",
+      "type": "scene",
+      "name": "574",
+      "number": 574
+    },
+    {
+      "id": "scene-575-1798575853429",
+      "type": "scene",
+      "name": "575",
+      "number": 575
     }
   ]
 }
